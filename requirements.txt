@@ -1,0 +1,6 @@
+matrix-nio>=0.25,<0.26
+apscheduler>=3.10,<4
+anthropic>=0.70
+yfinance>=0.2.50
+pandas>=2.2
+markdown>=3.6
